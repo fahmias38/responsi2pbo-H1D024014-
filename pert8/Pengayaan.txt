@@ -6,3 +6,12 @@ Setelah anda menyelesaikan kode, tolong jawab pertanyaan dibawah ini ya =
 3. Apa perbedaan mendasar antara extends dan implements dalam konteks interface, jika dilihat secara konsep tanpa melihat contoh kode?
 4. Apa alasan diperkenalkannya default method dalam interface, dan bagaimana fitur ini memengaruhi keberlangsungan (compatibility) suatu sistem yang sudah berjalan?
 5. Bagaimana konsep multiple interface memperluas fleksibilitas desain tanpa menimbulkan masalah kompleksitas yang biasa muncul pada multiple inheritance?
+
+
+JAWABAN
+1. Membuat adanya kontrak perilaku, misahin desain dengan implementasi (karena interface itu cuma berisi desain), support plimorfisme, support inheritance yang multiple. Interface itu menyediakan semua method yang udah didefinisikan yang pakai parameter dan return yang sama, lalu juga memenuhi perilaku yang diharapkan oleh sistem.
+2. Krena interface itu tidak berisi implementasi jad wajar kalau banyak yang bisa diimplementasi dengan cara yang memungkinkan berbeda. Maknanya, interface itu mewakili perilaku bukan bentuk, support extensible tanpa mengubah kode lama.
+3. extends itu mewakili pewarisan, sehingga dia sudah otomatis terimplementasikan dan tidak wajib untuk diubah lagi (kecuali abstract). Sedangkan implements itu mewakili pemenuhan kontrak wajib, jadi mau ga mau harus ditulis ulang semua methodnya.
+4. default memnugkinkan suatu atribut itu sudah memiliki nilai awal in case saat implementasi dia tidak diubah. Dengan adanya default, java bsia menambahkan metthod baru ke interface tanpa memaksa class-class lama menulis ulang implemnetasinya.
+5. Multiple inheritance memungkinkan ada beberapa masalah seperti: class yang extends 2 induk yang method dan atributnya sama membuat sistem bingung mau implementasi yang mana, atau misal beda juga sistem tetap bingung mau ambil yang mana; kalo 2 induk itu atributnya sama maka ada potensi duplikasi dan susah untuk debugging.
+Kalo multiple interface beda cerita karena dia tidak bawa implementasi, jadi walau sama ya pada akhirnya isinya akan beda tergantung kita isinya apa di class implementor; Objek bisa punya banyak role, tanpa memerlukan struktur pewarisan rumit; lebih gampang diuji dan dipasang.

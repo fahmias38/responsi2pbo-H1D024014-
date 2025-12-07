@@ -8,3 +8,13 @@ Jelaskan konsep encapsulation dan bagaimana method dapat membantu melindungi dat
 Mengapa constructor tidak memiliki return type, bahkan tidak menggunakan kata kunci void?
 
 Jawaban
+
+Constructor overloading adalah penulisan constructor yang duplikat/lebih dari 1 yang  fungsinya sama namun dengan parameter yang berbeda, kadang isiannya juga beda.
+
+Dengan cara proses pembuatan objectnya yang mana dalam pengisian parameternya itu menyeseuaikan suatu constructor. misal di main isinya hanya 3 parameter maka akan memanggil constructor yang menerima 3 parameter tersebut.
+
+Jika kita akses secara langsung misal gitar.nama, ya kita berarti mengakses secara langsung nama dari gitar tersebut dan bisa bebas mau diubah atau diambil, biasanya statenya bersifat public. Tapi jika menggunakan method setter itu berarti kita hanya bisa mengubah nilai karena memang fungsi setter hanya mengubah, biasanya setter digunakan ketika statenya itu bersifat private.
+
+Encapsulation adalah sebuah konsep di OOP untuk mengatur hak akses atribut supaya tidak bisa diakses dan diubah sembarangan serta menghindari error logic juga. Misal kita punya atribut stok yang tidak mungkin bernilai negatif, jika stok bersifat public maka bisa saja diubah negatif kapan saja karena bisa diakses tanpa setter. namun jika bersifat setter maka stok hanya bisa diakses melaui setter dan kita bisa memberi logic ke setter tersebut misal hanya bisa memasukkan jika <0.
+
+Karena constructor itu adalah method yang otomatis terpanggil saat pembuatan object, bertujuan untuk menginisiasi state yang dimiliki object yang dibuat. Bisa dibilang, return type itu sudah terwakili oleh keyword new yang disimpan di nama object.

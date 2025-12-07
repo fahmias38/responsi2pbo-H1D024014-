@@ -6,3 +6,11 @@ Setelah menyelesaikan kode, jawab pertanyaan berikut:
 3. Mengapa subclass wajib mengimplementasikan semua abstract method dari parent class?
 4. Mengapa abstract method tidak boleh memiliki isi implementasi di dalam abstract class?
 5. Bagaimana abstract class dapat mendukung konsep polimorfisme, dan mengapa objek yang direferensikan melalui tipe abstract class tetap dapat menjalankan perilaku berbeda pada masing-masing subclass?
+
+
+JAWABAN
+1. abstract calss adalah sebuah keyword yang menandakan bahwa class tersebut itu tidak bisa dibuat objectya secara langsung, ada methodnya yang belum lengkap. Kita butuh karena memastikan dan memaksa kelas yang menjadi turunannya itu wajib melakukan method yang dianggap penting dan menghindari logic error.
+2. abstract class: gabisa dibuat object, boleh punya method abstract jadi harus di extends, biasanya hanya untuk blueprint dari class lain. Sedangkan class baisa: bisa dibuat object, gaboleh punya method abstract, biasanya ya untuk membuat object.
+3. KArena abstract class itu adalah class yang belum lengkap dan memang menjadi sebuah kontrak yang wajib dipenuhi. kalo ga diimplementsikan maka polimorfisme bisa jadi gagal dilakukan dan java tidak mengiiznkan kita membuat object yang tidak lengkap.
+4. Karena absctarct class itu class yang belum punya perilaku, dia itu sebenarnya adalah method yang hanya mendefinisikan apa saja yang harus dilakukan oleh anaknya. Terus ya memang tujuannya utnuk diapksa override.
+5. Polimorfisme itukan bisa jalan kalo kita punya referensi dari induk. nah absctarct class itu boleh jadi tipe referensinya msial mesin a = new mesinjet(). Abstract class memastikan semua class itu punya method yang sama. Karena adanya dynamic dispatch: yang sebenrnya menentukan method mana yang dijalankan itu tipe object sebenarnya, bukan tipe refeensinya.

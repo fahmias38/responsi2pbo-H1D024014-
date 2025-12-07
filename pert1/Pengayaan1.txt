@@ -7,3 +7,10 @@ Apa yang terjadi jika kita mencoba mengubah nilai suatu konstanta setelah objek 
 Bagaimana cara mendefinisikan konstanta dalam bahasa Java?
 
 Jawaban
+Fungsi adalah sebuah method di java yang mengembalikkan sebuah nilai sehingga ia diinisialisasi menggunakan tipe seperti int/double dll, biasanya untuk menghitung rumus dan ingin dikembalikkan hasilnya. Sedangkan prosedur adalah method di java yang berfungi untuk menjalankan suatu prosedur kode tanpa mengembalikkan nilai, jadi dia diisisialisasi pakai void. Misal prosedur untuk menampilkan informasi.
+
+Adanya konstanta dalam suatu kelas itu bertujuan supaya state dengan tipe tersebut itu tidak dapat diubah lagi. Keuntungannya: memastikan tidak ada human error karena jika terubah tanpa sengaja maka akan melanggar SOP misalnya atau hukum yang berlaku.
+
+Jika suatu konstanta kita coba ubah maka java tidak mau running program dan mengembalikkan pesan error seperti '...cannot assigned' karena java tidak ingin ada konstanta yn=ang nilainya diubah.
+
+Cara definisi itu menggunakan keyword 'final'. Misal: final double pi = 3.14

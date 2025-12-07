@@ -9,3 +9,11 @@
 4. Bagaimana keyword super membantu membedakan atribut yang memiliki nama sama antara parent dan child?
 
 5. Mengapa pendekatan inheritance lebih efisien dibanding menyalin ulang seluruh atribut dan method ke dalam class Member?
+
+
+JAWABAN
+1. Karena constructor di class Customer itu memiliki parameter.
+2. Karena untuk menampilkan tampilan dari tampilkanInfo() dari class Customer. Jadi tidak perlu menulis cetka ulang.
+3. Misal saat method di class induk itu merupakan konsep validasi awal atau alur awal yang wajib dilakukan sebelum method dari class anak.
+4. Misal super.nama akan beda dengan object.nama. Jadi penggunaan awalnya saja bisa membedakan.
+5. Karena kita jadi tidak perlu membuang waktu untuk rewrite atribut atau method yang jelas jelas sama in case kita akan membuat banyak sekali class. Lalu juga ini akan memastikan bahwa kelas kelas yang menjadi anakan sudah pasti ada kemiripan/berasal dari kelompok yang sama.

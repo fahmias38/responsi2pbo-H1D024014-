@@ -67,7 +67,7 @@ Faktor aktivitas bersifat final (konstan)
 Artinya nilai ini tidak bisa diubah setelah diinisialisasi
 
 Jika kita mencoba menulis:
-p.faktorAktivitas = 1.5;
+p.faktor = 1.5;
 
 Maka compiler akan menolak dengan error:
 'cannot assign a value to final variable faktorAktivitas'

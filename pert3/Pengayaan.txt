@@ -8,3 +8,13 @@ Setelah menyelesaikan kode, jawab pertanyaan berikut:
 5. Mengapa kita perlu menggunakan Inheritance? Apa keuntungan utamanya dibandingkan membuat dua class yang terpisah sama sekali (misal class Karyawan dan class Manajer dibuat terpisah tanpa hubungan)?
 
 Jawaban:
+
+extends digunakan untuk menandakan bahwa class saat ini itu merupakan kelas anakan dari kelas tertuju(sebagai induk), sehingga dipastikan dia diwarisi semua state dan method yang diextends.
+
+overloading itu penulisan ulang method yang parameternya berbeda di dalam class yang sama, returnnya boleh sama boleh beda. Sedangkan overriding itu parameternya sama, returnnya sama, tujuannya untuk mengubah perilaku dari class induk
+
+super itu ibarat pintu akses untuk ke kelas induk, tujuannya untuk memanggil constructor dari kelas induk, bisa juga untuk mengakses atribut/method dari kelas induk.
+
+Jika nama dan gajiPokok dibuat private, maka Manajer tidak akan bisa mengakses atribut tersebtu secara langsung, karena di kode saat ini penggunaan atribut dari kelas induk itu secara langsung disebut nama atributnya. Sehingga akan error sewaktu compiling code. Solusinya adalah kita harus membuat getter setter sebagai pengganti akses dan bisa mengambil nilainya.
+
+Konsep inheritance itukan kelas induk mewarisi stribut dan methodnya ke kelas yang menajdi anaknya. Nah poinnya ada di pewarisan, kita jadi tidak perlu menulis ulang behavious dan state yang ada di kelas induk yang itu berlaku sama juga di kelas anak. Jdi kalo misal Manajer tidak mengextends Karyawan ya mau ga mau kita ahrus menulis ulang atribut yang sama dan method yang sama. Dan juga kelas Manajer itu menjadi sama sekali beda dengan Karyawan (Manajer itu buka Karyawan).
